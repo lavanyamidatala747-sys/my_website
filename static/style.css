@@ -1,0 +1,25 @@
+body {
+    background-color: aqua;
+    font-family: arial;
+    text-align:center;
+}
+
+.container {
+    margin-top: 150px;
+}
+
+h1 {
+    color: blue;
+}
+
+p {
+    font-size: 20px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+}
